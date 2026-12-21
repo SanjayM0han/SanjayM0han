@@ -141,8 +141,6 @@ If my guides or Uruppika helped you, you can buy me a chai:
 
 **UPI ID:** `sanjaymohan@kotakbank`
 
-[![Pay with any UPI app](https://img.shields.io/badge/%E2%82%B9%20Pay%20with%20any%20UPI%20app-GPay%20%C2%B7%20PhonePe%20%C2%B7%20Paytm%20%C2%B7%20BHIM-097939?style=for-the-badge)](https://sanjaymohan.pages.dev/pay/)
-
 [![UPI](https://img.shields.io/badge/UPI-sanjaymohan%40kotakbank-FF9933?style=for-the-badge)](https://sanjaymohan.pages.dev/pay/)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/SMohan323)
 
