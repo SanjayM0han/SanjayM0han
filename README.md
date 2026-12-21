@@ -102,20 +102,20 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="340" alt="Someone watching many screens at once" /><br/><sub><b>Client: “we didn’t change anything.”<br/>Me, with 14 terminal tabs open:</b></sub></td>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="340" alt="A cat typing very fast" /><br/><sub><b>Me typing <code>ceph -s</code> before the pager even rings</b></sub></td>
+    <td width="50%"><img src="assets/memes/01-tabs.svg" width="100%" alt="Client: we didn't change anything. Me, 14 terminal tabs later" /></td>
+    <td width="50%"><img src="assets/memes/02-typing.svg" width="100%" alt="The pager hasn't even rung yet. Me: already typing ceph -s" /></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/213760482-f7fa7b7b-7d6c-4063-bdd7-4483749948ad.gif" width="340" alt="It is not a bug, it is a feature" /><br/><sub><b>It’s not a bug.<br/>It’s an undocumented feature ✨</b></sub></td>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212898774-0a96dc1d-c908-4ce8-9dd7-a71aab6e1c2b.gif" width="340" alt="Pro level debugging" /><br/><sub><b>Pro-level debugging:<br/><code>echo "here 1"</code> … <code>echo "here 2"</code></b></sub></td>
+    <td width="50%"><img src="assets/memes/03-feature.svg" width="100%" alt="QA: I found a bug. Me: it's an undocumented feature" /></td>
+    <td width="50%"><img src="assets/memes/04-debugging.svg" width="100%" alt="Senior engineers: use a debugger. Me: echo here 1" /></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/218266069-da299265-d22b-41f5-99f1-cf8bfa951c42.gif" width="340" alt="A git pull that ends in a conflict" /><br/><sub><b><code>git pull</code> on a Friday evening 🫠</b></sub></td>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212284119-fbfd994d-8c2a-4a07-a75f-84e513833c1c.gif" width="340" alt="Coffee while working" /><br/><sub><b><code>sudo make me a chai</code> ☕<br/>Permission granted.</b></sub></td>
+    <td width="50%"><img src="assets/memes/05-gitpull.svg" width="100%" alt="Friday 6:58 p.m., one quick git pull, and it's a merge conflict" /></td>
+    <td width="50%"><img src="assets/memes/06-chai.svg" width="100%" alt="Running on 0% chai. sudo make me a chai, granted" /></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/218265809-298cf362-076e-42fe-a107-37d98bd4b965.gif" width="340" alt="Monday arrives again" /><br/><sub><b>Monday, 9 a.m.<br/>47 unread alerts. Good morning to me.</b></sub></td>
-    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/213760710-201a57d2-95f1-45c7-b910-44faf209d2f8.gif" width="340" alt="An ultra confident coder" /><br/><sub><b>Deploying on a Friday because<br/>the backups are immutable 😎</b></sub></td>
+    <td width="50%"><img src="assets/memes/07-monday.svg" width="100%" alt="Monday 9 a.m.: 47 unread alerts. Good morning to me" /></td>
+    <td width="50%"><img src="assets/memes/08-deploy.svg" width="100%" alt="Deploying on a Friday? Relax, the backups are immutable" /></td>
   </tr>
 </table>
 </div>

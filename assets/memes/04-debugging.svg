@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="330" viewBox="0 0 440 330" role="img" aria-label="Senior engineers: “use a debugger.” Me: echo &quot;here 1&quot;…">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#131c3a"/></linearGradient>
+<radialGradient id="glow" cx=".85" cy=".1" r=".75"><stop offset="0" stop-color="#a78bfa" stop-opacity=".28"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+<clipPath id="cc"><rect width="440" height="330" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,'DejaVu Sans',sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+@keyframes gl{0%,100%{opacity:.7}50%{opacity:1}} .gl{animation:gl 5s ease-in-out infinite}
+@keyframes hunt{0%,100%{transform:translate(0,0) rotate(-8deg)}25%{transform:translate(-30px,16px) rotate(4deg)}50%{transform:translate(-8px,40px) rotate(-4deg)}75%{transform:translate(18px,18px) rotate(6deg)}}
+.lens{animation:hunt 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#cc)">
+<rect width="440" height="330" fill="url(#bg)"/><rect width="440" height="330" fill="url(#grid)"/><rect class="gl" width="440" height="330" fill="url(#glow)"/>
+<rect x="20" y="20" width="4" height="22" rx="2" fill="#a78bfa"/>
+<text x="34" y="37" font-size="14.5" font-weight="600" fill="#94a3b8">Senior engineers: “use a debugger.”</text>
+<rect x="30" y="54" width="380" height="206" rx="9" fill="#0b1224" stroke="#a78bfa" stroke-opacity=".7" stroke-width="1.4"/><path d="M30 63q0-9 9-9h362q9 0 9 9v9h-380z" fill="#18233f"/><circle cx="42" cy="63" r="3" fill="#ef5c55"/><circle cx="52" cy="63" r="3" fill="#fbbf24"/><circle cx="62" cy="63" r="3" fill="#4ade80"/><text class="m" x="402" y="67" text-anchor="end" font-size="9" fill="#94a3b8">debug.sh</text><text class="m" x="46" y="92" font-size="14" fill="#e6edf7" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0500;0.94" calcMode="discrete" dur="8.0s" repeatCount="indefinite"/><tspan fill="#ff8a7a">$</tspan> ./deploy.sh</text><text class="m" x="46" y="115" font-size="14" fill="#94a3b8" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1500;0.94" calcMode="discrete" dur="8.0s" repeatCount="indefinite"/>here 1</text><text class="m" x="46" y="138" font-size="14" fill="#94a3b8" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2375;0.94" calcMode="discrete" dur="8.0s" repeatCount="indefinite"/>here 2</text><text class="m" x="46" y="161" font-size="14" fill="#94a3b8" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3250;0.94" calcMode="discrete" dur="8.0s" repeatCount="indefinite"/>here 2</text><text class="m" x="46" y="184" font-size="14" fill="#fbbf24" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4250;0.94" calcMode="discrete" dur="8.0s" repeatCount="indefinite"/>here 2 ???</text><text class="m" x="46" y="207" font-size="14" fill="#ff8a7a" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5375;0.94" calcMode="discrete" dur="8.0s" repeatCount="indefinite"/>how is it still here 2</text><text class="m" x="46" y="230" font-size="14" fill="#4ade80" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6750;0.94" calcMode="discrete" dur="8.0s" repeatCount="indefinite"/>here 3  # finally</text><g transform="translate(330,150)"><g class="lens"><circle r="30" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="5"/><path d="M21 21l26 26" stroke="#a78bfa" stroke-width="9" stroke-linecap="round"/><path d="M-14-12a18 18 0 0 1 14-8" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/></g></g>
+<rect x="0" y="268" width="440" height="62" fill="#000" fill-opacity=".22"/>
+<text x="220.0" y="305" text-anchor="middle" font-size="17" font-weight="800"><tspan fill="#e6edf7">Me: </tspan><tspan fill="#a78bfa" class="m">echo &quot;here 1&quot;</tspan><tspan fill="#e6edf7">…</tspan></text>
+</g>
+<rect x="1" y="1" width="438" height="328" rx="19" fill="none" stroke="#2a3a66" stroke-width="2"/>
+<rect x="1" y="1" width="438" height="328" rx="19" fill="none" stroke="#a78bfa" stroke-opacity=".35" stroke-width="1"/>
+</svg>
