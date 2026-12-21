@@ -1,20 +1,23 @@
-<h1 align="center">Hi 👋, I'm Sanjay Mohan</h1>
-<h3 align="center">Systems Engineer · Ceph & Proxmox · Linux · Security</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://sanjaymohan.pages.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=EF5C55&center=true&vCenter=true&width=640&lines=Systems+Engineer+%40+IP+Technics;Ceph+%E2%80%A2+Proxmox+VE+%E2%80%A2+Kubernetes+%E2%80%A2+Linux;~1.5+PB+of+Ceph+storage+managed;Building+Uruppika+-+an+open-source+Android+app" alt="Systems Engineer @ IP Technics | Ceph • Proxmox VE • Kubernetes • Linux" />
-  </a>
-</p>
+<a href="https://sanjaymohan.pages.dev"><img src="assets/hero.svg" width="100%" alt="Sanjay Mohan, Systems Engineer at IP Technics, next to an animated server rack, a cloud and a ceph status terminal" /></a>
 
-<p align="center">
-  <a href="https://sanjaymohan.pages.dev"><img src="https://img.shields.io/badge/Website-sanjaymohan.pages.dev-F38020?style=flat&logo=cloudflarepages&logoColor=white" alt="Website" /></a>
-  <a href="https://linkedin.com/in/sanjay-mohan-246b71235"><img src="https://img.shields.io/badge/LinkedIn-Sanjay%20Mohan-0A66C2?style=flat" alt="LinkedIn" /></a>
-  <a href="mailto:sanjaymohan237@gmail.com"><img src="https://img.shields.io/badge/Email-sanjaymohan237%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=sanjaym0han&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+<img src="assets/ticker.svg" width="100%" alt="Scrolling list of the tools I work with" />
 
----
+<br/>
+
+<a href="https://sanjaymohan.pages.dev"><img src="https://img.shields.io/badge/Website-sanjaymohan.pages.dev-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Website" /></a>
+<a href="https://linkedin.com/in/sanjay-mohan-246b71235"><img src="https://img.shields.io/badge/LinkedIn-Sanjay%20Mohan-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:sanjaymohan237@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=sanjaym0han&label=Profile%20views&color=ef5c55&style=for-the-badge" alt="Profile views" />
+
+<br/><br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="620" alt="Pixel-art room with a glowing monitor" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
 ## 🧑‍💻 About me
 
@@ -25,71 +28,48 @@
 - 🌱 Currently working towards **RHCE** and **AWS Certified Solutions Architect – Associate**.
 - 📍 Kollam, Kerala, India · 📄 [My Resume](https://flowcv.com/resume/2agjief0itj4)
 
+<div align="center">
+<img src="assets/journey.svg" width="100%" alt="Animated journey: BCA, MCA in Cybersecurity, Ceph engineer at Amrita, Systems Engineer at IP Technics, and Uruppika" />
+</div>
+
 ## 🧰 What I work on
 
-| Area | What that looks like day to day |
-|---|---|
-| 🗄️ **Storage** | Ceph (cephadm & Rook), RBD mirroring, CephFS (Linux & Windows clients), RGW / S3, ZFS, Samba, multi-node Nextcloud with MariaDB Galera + HAProxy |
-| 🖥️ **Virtualization & HCI** | Proxmox VE clusters, Harvester HCI, KVM / QEMU, Dell PowerEdge with iDRAC |
-| ☸️ **Containers** | Kubernetes, RKE2, Rancher, Docker |
-| ☁️ **Cloud** | AWS (ECS Fargate, RDS, ElastiCache, ALB, S3), Cloudflare, Google Cloud |
-| 🌐 **Networking & Security** | OPNsense, FortiGate, IPsec site-to-site VPNs, VLAN design, OpenVAS, Wazuh, Kali Linux |
-| 📬 **Mail & Backup** | grommunio, Zimbra, mail migrations to Google Workspace, NAKIVO backups to immutable S3 |
+| | Area | What that looks like day to day |
+|---|---|---|
+| 🗄️ | **Storage** | Ceph (cephadm & Rook), RBD mirroring, CephFS (Linux & Windows clients), RGW / S3, ZFS, Samba, multi-node Nextcloud with MariaDB Galera + HAProxy |
+| 🖥️ | **Virtualization & HCI** | Proxmox VE clusters, Harvester HCI, KVM / QEMU, Dell PowerEdge with iDRAC |
+| ☸️ | **Containers** | Kubernetes, RKE2, Rancher, Docker |
+| ☁️ | **Cloud** | AWS (ECS Fargate, RDS, ElastiCache, ALB, S3), Cloudflare, Google Cloud |
+| 🌐 | **Networking & Security** | OPNsense, FortiGate, IPsec site-to-site VPNs, VLAN design, OpenVAS, Wazuh, Kali Linux |
+| 📬 | **Mail & Backup** | grommunio, Zimbra, mail migrations to Google Workspace, NAKIVO backups to immutable S3 |
 
-## 💻 Tech stack
+## 💻 Toolbox
 
-**Storage & virtualization**<br/>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,redhat,debian,ubuntu,kali,windows,bash,powershell,vim,ansible,docker,kubernetes,nginx&perline=13&theme=dark" alt="Linux, Red Hat, Debian, Ubuntu, Kali, Windows, Bash, PowerShell, Vim, Ansible, Docker, Kubernetes, NGINX" />
+<br/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,prometheus,grafana,postgres,redis,git,github,githubactions,py,java,androidstudio&perline=13&theme=dark" alt="AWS, Google Cloud, Cloudflare, Prometheus, Grafana, PostgreSQL, Redis, Git, GitHub, GitHub Actions, Python, Java, Android Studio" />
+
+<br/><br/>
+
 ![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=for-the-badge&logo=ceph&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox%20VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Harvester](https://img.shields.io/badge/Harvester%20HCI-30BA78?style=for-the-badge)
 ![OpenZFS](https://img.shields.io/badge/OpenZFS-2A667F?style=for-the-badge&logo=openzfs&logoColor=white)
-![QEMU](https://img.shields.io/badge/KVM%20%2F%20QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white)
-![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white)
-
-**Containers & cloud**<br/>
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Rancher](https://img.shields.io/badge/Rancher%20%2F%20RKE2-0075A8?style=for-the-badge&logo=rancher&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-**Operating systems**<br/>
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Rocky Linux](https://img.shields.io/badge/Rocky%20Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
-![AlmaLinux](https://img.shields.io/badge/AlmaLinux-000000?style=for-the-badge&logo=almalinux&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-
-**Networking & security**<br/>
 ![OPNsense](https://img.shields.io/badge/OPNsense-E44A20?style=for-the-badge&logo=opnsense&logoColor=white)
 ![Fortinet](https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-3595F9?style=for-the-badge)
 ![OpenVAS](https://img.shields.io/badge/OpenVAS-66C430?style=for-the-badge)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![HAProxy](https://img.shields.io/badge/HAProxy-169BD6?style=for-the-badge&logo=haproxy&logoColor=white)
-![Let's Encrypt](https://img.shields.io/badge/Let's%20Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white)
 
-**Monitoring & data**<br/>
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+<br/>
 
-**Scripting, automation & apps**<br/>
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![Vim](https://img.shields.io/badge/vi%20%2F%20Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
+<img src="assets/terminal.svg" width="90%" alt="Animated terminal: whoami prints sanjay mohan, systems engineer at ip technics; ceph health prints HEALTH_OK" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
 ## 🚀 Featured projects
 
@@ -113,13 +93,33 @@
 
 🎓 **MCA (Cybersecurity)** and **BCA** — Amrita Vishwa Vidyapeetham
 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
+
+## 🎮 Fun corner
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="400" alt="Multi-screen analysis" /><br/><sub><b>watching Grafana while Ceph rebalances</b></sub></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/215283295-44de9069-d569-4963-ba8f-264443a54c6d.gif" width="400" alt="Working with a hot drink" /><br/><sub><b>chai first, then <code>ceph -s</code></b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="400" alt="Coding in peace" /><br/><sub><b>patching servers at 2 a.m., calmly</b></sub></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400" alt="An awesome workspace" /><br/><sub><b>homelab goals</b></sub></td>
+  </tr>
+</table>
+<sub>GIFs from <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool-GIFs-For-GitHub</a>, artwork by their original creators.</sub>
+</div>
+
 ## 🐍 Contribution activity
 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SanjayM0han/SanjayM0han/output/snake.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SanjayM0han/SanjayM0han/output/snake-light.svg" />
-  <img src="https://raw.githubusercontent.com/SanjayM0han/SanjayM0han/output/snake.svg" alt="Snake eating my contribution graph" />
+  <img src="https://raw.githubusercontent.com/SanjayM0han/SanjayM0han/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
+</div>
 
 ## 🎧 On repeat
 
@@ -144,3 +144,7 @@ If my guides or Uruppika helped you, you can buy me a chai:
 
 [![UPI](https://img.shields.io/badge/UPI-sanjaymohan%40kotakbank-FF9933?style=for-the-badge)](https://sanjaymohan.pages.dev)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/SMohan323)
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
+
+<div align="center"><sub>Thanks for stopping by · <code>HEALTH_OK</code> 💚</sub></div>

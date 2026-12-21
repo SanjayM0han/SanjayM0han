@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="Sanjay Mohan, Systems Engineer at IP Technics, next to an animated server rack, a cloud and a ceph status terminal">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#131c3a"/></linearGradient>
+<radialGradient id="gC" cx=".82" cy=".18" r=".55"><stop offset="0" stop-color="#ef5c55" stop-opacity=".35"/><stop offset="1" stop-color="#ef5c55" stop-opacity="0"/></radialGradient>
+<radialGradient id="gT" cx=".1" cy=".95" r=".6"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+ <stop offset="0" stop-color="#ef5c55"><animate attributeName="stop-color" values="#ef5c55;#fbbf24;#2dd4bf;#ef5c55" dur="9s" repeatCount="indefinite"/></stop>
+ <stop offset=".5" stop-color="#fbbf24"><animate attributeName="stop-color" values="#fbbf24;#2dd4bf;#ef5c55;#fbbf24" dur="9s" repeatCount="indefinite"/></stop>
+ <stop offset="1" stop-color="#2dd4bf"><animate attributeName="stop-color" values="#2dd4bf;#ef5c55;#fbbf24;#2dd4bf" dur="9s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="900" height="400" rx="24"/></clipPath>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,'DejaVu Sans',sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@keyframes led{0%,55%{opacity:1}60%,100%{opacity:.18}}
+@keyframes act{0%,100%{opacity:.25}30%{opacity:1}60%{opacity:.4}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes shine{0%{transform:translateX(-260px) skewX(-18deg)}35%,100%{transform:translateX(1100px) skewX(-18deg)}}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+@keyframes chip{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.tw{animation:tw 3s ease-in-out infinite} .pulse{animation:pulse 5s ease-in-out infinite}
+.bob{animation:bob 5s ease-in-out infinite} .bob2{animation:bob2 6s ease-in-out infinite}
+.led{animation:led 1.3s steps(1) infinite} .act{animation:act .9s ease-in-out infinite}
+.flow{animation:flow 1.2s linear infinite} .shine{animation:shine 9s ease-in-out infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+.chip{animation:chip 4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="900" height="400" fill="url(#bg)"/><rect width="900" height="400" fill="url(#grid)"/>
+<rect class="pulse" width="900" height="400" fill="url(#gC)"/><rect class="pulse" style="animation-delay:-2.5s" width="900" height="400" fill="url(#gT)"/>
+<circle class="tw" style="animation-delay:-1.10s;animation-duration:2.3s" cx="580" cy="41" r="0.8" fill="#fff"/>
+<circle class="tw" style="animation-delay:-1.25s;animation-duration:2.8s" cx="456" cy="28" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-2.84s;animation-duration:3.7s" cx="494" cy="36" r="0.8" fill="#fff"/>
+<circle class="tw" style="animation-delay:-0.15s;animation-duration:2.7s" cx="521" cy="37" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-0.43s;animation-duration:2.5s" cx="499" cy="64" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-1.69s;animation-duration:3.6s" cx="569" cy="153" r="0.8" fill="#fff"/>
+<circle class="tw" style="animation-delay:-1.08s;animation-duration:2.8s" cx="688" cy="187" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-2.29s;animation-duration:3.5s" cx="823" cy="171" r="0.8" fill="#fff"/>
+<circle class="tw" style="animation-delay:-1.78s;animation-duration:3.5s" cx="773" cy="131" r="1.2" fill="#fff"/>
+<circle class="tw" style="animation-delay:-0.18s;animation-duration:3.8s" cx="832" cy="190" r="0.8" fill="#fff"/>
+<circle class="tw" style="animation-delay:-0.85s;animation-duration:3.1s" cx="577" cy="383" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-1.07s;animation-duration:3.6s" cx="595" cy="22" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-0.24s;animation-duration:3.2s" cx="362" cy="355" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-2.59s;animation-duration:2.8s" cx="493" cy="343" r="1.5" fill="#fff"/>
+<circle class="tw" style="animation-delay:-0.25s;animation-duration:2.5s" cx="780" cy="370" r="1" fill="#fff"/>
+<circle class="tw" style="animation-delay:-0.79s;animation-duration:2.2s" cx="586" cy="18" r="1" fill="#fff"/>
+<circle class="tw" style="animation-delay:-1.37s;animation-duration:4.2s" cx="507" cy="369" r="0.8" fill="#fff"/>
+<circle class="tw" style="animation-delay:-1.19s;animation-duration:3.1s" cx="839" cy="267" r="1.5" fill="#fff"/>
+<g transform="translate(52,58)"><rect width="206" height="30" rx="15" fill="#0f1a33" stroke="#2a3a66"/><circle cx="18" cy="15" r="5" fill="#4ade80"/><circle class="ping" cx="18" cy="15" r="5" fill="#4ade80"/><text x="32" y="20" font-size="13" fill="#e6edf7" font-weight="600">online · Kollam, Kerala</text></g>
+<text x="52" y="132" font-size="22" fill="#94a3b8" font-weight="600">Hi there, I'm</text>
+<text x="50" y="186" font-size="52" font-weight="800" fill="url(#name)" letter-spacing="-.5">Sanjay Mohan</text>
+<text x="52" y="226" font-size="21" fill="#e6edf7" font-weight="700">Systems Engineer <tspan fill="#ff8a7a">@</tspan> IP Technics</text>
+<text x="52" y="258" font-size="15.5" fill="#94a3b8">I keep storage, servers and networks calm,</text>
+<text x="52" y="280" font-size="15.5" fill="#94a3b8">and build small apps on the side.</text>
+<g class="chip" style="animation-delay:-0.0s"><g transform="translate(52,306)"><rect width="67" height="28" rx="14" fill="#ef5c55" fill-opacity=".12" stroke="#ef5c55" stroke-opacity=".7"/><circle cx="13" cy="14" r="3.5" fill="#ef5c55"/><text x="22" y="19" font-size="13" font-weight="700" fill="#e6edf7">Ceph</text></g></g>
+<g class="chip" style="animation-delay:-0.7s"><g transform="translate(129,306)"><rect width="94" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".7"/><circle cx="13" cy="14" r="3.5" fill="#fbbf24"/><text x="22" y="19" font-size="13" font-weight="700" fill="#e6edf7">Proxmox</text></g></g>
+<g class="chip" style="animation-delay:-1.4s"><g transform="translate(233,306)"><rect width="114" height="28" rx="14" fill="#38bdf8" fill-opacity=".12" stroke="#38bdf8" stroke-opacity=".7"/><circle cx="13" cy="14" r="3.5" fill="#38bdf8"/><text x="22" y="19" font-size="13" font-weight="700" fill="#e6edf7">Kubernetes</text></g></g>
+<g class="chip" style="animation-delay:-2.1s"><g transform="translate(358,306)"><rect width="91" height="28" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="13" cy="14" r="3.5" fill="#a78bfa"/><text x="22" y="19" font-size="13" font-weight="700" fill="#e6edf7">Security</text></g></g>
+<path d="M600 108 C 610 150, 660 120, 690 150" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 6" class="flow"/>
+<circle r="3.5" fill="#2dd4bf" filter="url(#glow)"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M600 108 C 610 150, 660 120, 690 150"/></circle>
+<circle r="3.5" fill="#2dd4bf" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M600 108 C 610 150, 660 120, 690 150"/></circle>
+<circle r="3.5" fill="#2dd4bf" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M600 108 C 610 150, 660 120, 690 150"/></circle>
+<g class="bob2"><g transform="translate(540,54)"><path d="M22 52 h86 a22 22 0 0 0 0-44 a30 30 0 0 0-56-8 a24 24 0 0 0-30 22 a15 15 0 0 0 0 30z" fill="#16244a" stroke="#38bdf8" stroke-opacity=".8" stroke-width="2"/><text x="64" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#38bdf8">AWS · S3</text></g></g>
+<g class="bob" style="animation-duration:7s">
+<rect x="668" y="150" width="186" height="222" rx="12" fill="#0d1630" stroke="#2a3a66" stroke-width="2"/>
+<rect x="684" y="372" width="14" height="10" rx="3" fill="#2a3a66"/><rect x="824" y="372" width="14" height="10" rx="3" fill="#2a3a66"/>
+<rect x="678" y="162" width="166" height="32" rx="6" fill="#16213f" stroke="#22305a"/>
+<circle class="led" style="animation-duration:1.06s;animation-delay:-1.09s" cx="692" cy="178" r="3.4" fill="#4ade80" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.25s;animation-delay:-1.21s" cx="703" cy="178" r="3.4" fill="#4ade80" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.64s;animation-delay:-0.13s" cx="714" cy="178" r="3.4" fill="#fbbf24" filter="url(#glow)"/>
+<text class="m" x="728" y="182" font-size="10.5" fill="#94a3b8">ceph-osd</text>
+<rect class="act" style="animation-delay:-0.01s;animation-duration:1.27s" x="804" y="171" width="5" height="14" rx="1.5" fill="#4ade80" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.26s;animation-duration:0.79s" x="813" y="171" width="5" height="14" rx="1.5" fill="#4ade80" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-1.00s;animation-duration:0.98s" x="822" y="171" width="5" height="14" rx="1.5" fill="#4ade80" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.84s;animation-duration:0.98s" x="831" y="171" width="5" height="14" rx="1.5" fill="#4ade80" fill-opacity=".8"/>
+<rect x="678" y="202" width="166" height="32" rx="6" fill="#16213f" stroke="#22305a"/>
+<circle class="led" style="animation-duration:1.66s;animation-delay:-0.30s" cx="692" cy="218" r="3.4" fill="#fbbf24" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.65s;animation-delay:-1.74s" cx="703" cy="218" r="3.4" fill="#4ade80" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.48s;animation-delay:-1.48s" cx="714" cy="218" r="3.4" fill="#fbbf24" filter="url(#glow)"/>
+<text class="m" x="728" y="222" font-size="10.5" fill="#94a3b8">pve-node</text>
+<rect class="act" style="animation-delay:-0.67s;animation-duration:0.65s" x="804" y="211" width="5" height="14" rx="1.5" fill="#fbbf24" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.76s;animation-duration:1.07s" x="813" y="211" width="5" height="14" rx="1.5" fill="#fbbf24" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.30s;animation-duration:0.62s" x="822" y="211" width="5" height="14" rx="1.5" fill="#fbbf24" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.87s;animation-duration:0.98s" x="831" y="211" width="5" height="14" rx="1.5" fill="#fbbf24" fill-opacity=".8"/>
+<rect x="678" y="242" width="166" height="32" rx="6" fill="#16213f" stroke="#22305a"/>
+<circle class="led" style="animation-duration:1.78s;animation-delay:-1.76s" cx="692" cy="258" r="3.4" fill="#38bdf8" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.77s;animation-delay:-1.84s" cx="703" cy="258" r="3.4" fill="#4ade80" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.29s;animation-delay:-1.60s" cx="714" cy="258" r="3.4" fill="#fbbf24" filter="url(#glow)"/>
+<text class="m" x="728" y="262" font-size="10.5" fill="#94a3b8">k8s-rke2</text>
+<rect class="act" style="animation-delay:-0.44s;animation-duration:1.35s" x="804" y="251" width="5" height="14" rx="1.5" fill="#38bdf8" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.88s;animation-duration:0.68s" x="813" y="251" width="5" height="14" rx="1.5" fill="#38bdf8" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.14s;animation-duration:0.77s" x="822" y="251" width="5" height="14" rx="1.5" fill="#38bdf8" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.97s;animation-duration:0.95s" x="831" y="251" width="5" height="14" rx="1.5" fill="#38bdf8" fill-opacity=".8"/>
+<rect x="678" y="282" width="166" height="32" rx="6" fill="#16213f" stroke="#22305a"/>
+<circle class="led" style="animation-duration:1.64s;animation-delay:-0.60s" cx="692" cy="298" r="3.4" fill="#ef5c55" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.46s;animation-delay:-0.77s" cx="703" cy="298" r="3.4" fill="#4ade80" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.23s;animation-delay:-1.17s" cx="714" cy="298" r="3.4" fill="#fbbf24" filter="url(#glow)"/>
+<text class="m" x="728" y="302" font-size="10.5" fill="#94a3b8">fw-edge</text>
+<rect class="act" style="animation-delay:-0.58s;animation-duration:1.32s" x="804" y="291" width="5" height="14" rx="1.5" fill="#ef5c55" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.68s;animation-duration:1.34s" x="813" y="291" width="5" height="14" rx="1.5" fill="#ef5c55" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.86s;animation-duration:1.39s" x="822" y="291" width="5" height="14" rx="1.5" fill="#ef5c55" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.67s;animation-duration:0.73s" x="831" y="291" width="5" height="14" rx="1.5" fill="#ef5c55" fill-opacity=".8"/>
+<rect x="678" y="322" width="166" height="32" rx="6" fill="#16213f" stroke="#22305a"/>
+<circle class="led" style="animation-duration:1.99s;animation-delay:-1.93s" cx="692" cy="338" r="3.4" fill="#a78bfa" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:2.06s;animation-delay:-1.14s" cx="703" cy="338" r="3.4" fill="#4ade80" filter="url(#glow)"/>
+<circle class="led" style="animation-duration:1.77s;animation-delay:-0.42s" cx="714" cy="338" r="3.4" fill="#fbbf24" filter="url(#glow)"/>
+<text class="m" x="728" y="342" font-size="10.5" fill="#94a3b8">backup</text>
+<rect class="act" style="animation-delay:-0.83s;animation-duration:1.06s" x="804" y="331" width="5" height="14" rx="1.5" fill="#a78bfa" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.28s;animation-duration:0.65s" x="813" y="331" width="5" height="14" rx="1.5" fill="#a78bfa" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.85s;animation-duration:1.39s" x="822" y="331" width="5" height="14" rx="1.5" fill="#a78bfa" fill-opacity=".8"/>
+<rect class="act" style="animation-delay:-0.09s;animation-duration:1.24s" x="831" y="331" width="5" height="14" rx="1.5" fill="#a78bfa" fill-opacity=".8"/>
+</g>
+<g transform="translate(842,142)"><circle r="15" fill="#a78bfa" fill-opacity=".18"/><circle class="ping" r="15" fill="none" stroke="#a78bfa"/><rect x="-7" y="-2" width="14" height="11" rx="2" fill="#a78bfa"/><path d="M-4.5-2v-3.5a4.5 4.5 0 0 1 9 0V-2" fill="none" stroke="#a78bfa" stroke-width="2.2"/></g>
+<g class="bob" style="animation-delay:-2s">
+<rect x="498" y="236" width="196" height="92" rx="10" fill="#0b1224" stroke="#ef5c55" stroke-opacity=".85" stroke-width="1.6"/>
+<rect x="498" y="236" width="196" height="22" rx="10" fill="#18233f"/><rect x="498" y="248" width="196" height="10" fill="#18233f"/>
+<circle cx="512" cy="247" r="3.6" fill="#ef5c55"/>
+<circle cx="524" cy="247" r="3.6" fill="#fbbf24"/>
+<circle cx="536" cy="247" r="3.6" fill="#4ade80"/>
+<text class="m" x="684" y="251" text-anchor="end" font-size="9.5" fill="#94a3b8">sanjay@sanjay</text>
+<clipPath id="tc"><rect x="524" y="266" height="20" width="0"><animate attributeName="width" values="0;7.8;15.6;23.4;31.2;39.0;46.8;54.6;0" keyTimes="0;0.1;0.145;0.19;0.235;0.28;0.325;0.37;0.95" calcMode="discrete" dur="6.0s" repeatCount="indefinite"/></rect></clipPath>
+<text class="m" x="510" y="280" font-size="13" fill="#ff8a7a">$</text>
+<text class="m" x="524" y="280" font-size="13" fill="#e6edf7" clip-path="url(#tc)">ceph -s</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.475;0.95" calcMode="discrete" dur="6.0s" repeatCount="indefinite"/><text class="m" x="510" y="300" font-size="12" fill="#94a3b8">health: <tspan fill="#4ade80" font-weight="700">HEALTH_OK</tspan></text><text class="m" x="510" y="317" font-size="11" fill="#94a3b8">1.5 PB · pgs active+clean</text></g>
+</g>
+<rect class="shine" x="0" y="-40" width="140" height="480" fill="url(#shine)"/>
+</g>
+<rect x="1" y="1" width="898" height="398" rx="23" fill="none" stroke="#2a3a66" stroke-width="2"/>
+</svg>
