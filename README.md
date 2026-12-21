@@ -97,18 +97,46 @@
 
 ## 🎮 Fun corner
 
+<p align="center"><i>Where uptime meets memes. Proudly running on chai and <code>HEALTH_OK</code>.</i></p>
+
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="400" alt="Multi-screen analysis" /><br/><sub><b>watching Grafana while Ceph rebalances</b></sub></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/215283295-44de9069-d569-4963-ba8f-264443a54c6d.gif" width="400" alt="Working with a hot drink" /><br/><sub><b>chai first, then <code>ceph -s</code></b></sub></td>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="340" alt="Someone watching many screens at once" /><br/><sub><b>Client: “we didn’t change anything.”<br/>Me, with 14 terminal tabs open:</b></sub></td>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="340" alt="A cat typing very fast" /><br/><sub><b>Me typing <code>ceph -s</code> before the pager even rings</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="400" alt="Coding in peace" /><br/><sub><b>patching servers at 2 a.m., calmly</b></sub></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400" alt="An awesome workspace" /><br/><sub><b>homelab goals</b></sub></td>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/213760482-f7fa7b7b-7d6c-4063-bdd7-4483749948ad.gif" width="340" alt="It is not a bug, it is a feature" /><br/><sub><b>It’s not a bug.<br/>It’s an undocumented feature ✨</b></sub></td>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212898774-0a96dc1d-c908-4ce8-9dd7-a71aab6e1c2b.gif" width="340" alt="Pro level debugging" /><br/><sub><b>Pro-level debugging:<br/><code>echo "here 1"</code> … <code>echo "here 2"</code></b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/218266069-da299265-d22b-41f5-99f1-cf8bfa951c42.gif" width="340" alt="A git pull that ends in a conflict" /><br/><sub><b><code>git pull</code> on a Friday evening 🫠</b></sub></td>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/212284119-fbfd994d-8c2a-4a07-a75f-84e513833c1c.gif" width="340" alt="Coffee while working" /><br/><sub><b><code>sudo make me a chai</code> ☕<br/>Permission granted.</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/218265809-298cf362-076e-42fe-a107-37d98bd4b965.gif" width="340" alt="Monday arrives again" /><br/><sub><b>Monday, 9 a.m.<br/>47 unread alerts. Good morning to me.</b></sub></td>
+    <td align="center" width="50%"><img src="https://user-images.githubusercontent.com/74038190/213760710-201a57d2-95f1-45c7-b910-44faf209d2f8.gif" width="340" alt="An ultra confident coder" /><br/><sub><b>Deploying on a Friday because<br/>the backups are immutable 😎</b></sub></td>
   </tr>
 </table>
 </div>
+
+<details>
+<summary><b>📜 Sysadmin proverbs I live by (click to open)</b></summary>
+
+<br/>
+
+- 🌐 It’s always DNS. Even when it isn’t, it’s DNS.
+- 🏠 There’s no place like `127.0.0.1`.
+- 🔁 Have you tried turning it off and on again? *(in a maintenance window, of course)*
+- 🤷 Works on my VM `¯\_(ツ)_/¯`
+- 💾 Backups are optional. Restores are not.
+- 🐙 `HEALTH_WARN` is just Ceph asking for a little attention.
+- 🗓️ Real engineers don’t deploy on Friday. We just *think* about it.
+- 🦸 With great `sudo` comes great responsibility.
+- 🔥 There are two kinds of people: those who have lost data, and those who will.
+- 😴 `uptime` > my sleep schedule.
+
+</details>
 
 ## 🐍 Contribution activity
 
