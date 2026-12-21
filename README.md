@@ -108,7 +108,6 @@
     <td align="center"><img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400" alt="An awesome workspace" /><br/><sub><b>homelab goals</b></sub></td>
   </tr>
 </table>
-<sub>GIFs from <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool-GIFs-For-GitHub</a>, artwork by their original creators.</sub>
 </div>
 
 ## 🐍 Contribution activity
@@ -142,7 +141,7 @@ If my guides or Uruppika helped you, you can buy me a chai:
 
 **UPI ID:** `sanjaymohan@kotakbank`
 
-[![UPI](https://img.shields.io/badge/UPI-sanjaymohan%40kotakbank-FF9933?style=for-the-badge)](https://sanjaymohan.pages.dev)
+[![UPI](https://img.shields.io/badge/UPI-sanjaymohan%40kotakbank-FF9933?style=for-the-badge)](https://sanjaymohan.pages.dev/pay/)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/SMohan323)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
