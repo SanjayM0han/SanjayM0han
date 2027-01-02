@@ -24,7 +24,7 @@
 - 🛠️ **Systems Engineer at IP Technics LLC** — I design, build and run infrastructure for clients: Proxmox VE clusters, firewalls and site-to-site VPNs, mail servers, backups and AWS deployments.
 - 💾 Spent **2 years as a Software Defined Storage Engineer (Ceph) at Amrita Vishwa Vidyapeetham**, looking after **~1.5 PB of Ceph storage** — cluster upgrades from Quincy to Squid, Rook-Ceph on Harvester/RKE2 and RBD mirroring across clusters.
 - 🔐 **MCA in Cybersecurity** — I run vulnerability assessments with OpenVAS, build SIEM and log pipelines with Wazuh and Fluent Bit, and keep a Kali box close by.
-- 📱 Building **[Uruppika](https://sanjaymohan.pages.dev/uruppika/)**, an open-source Android app that tells you how much you can spend today so your salary lasts till payday. Play Store launch coming soon.
+- 📱 Building **[Uruppika](https://sanjaymohan.pages.dev/uruppika/)**, an open-source Android app that tells you how much you can spend today so your salary lasts till payday. Now on [Google Play](https://play.google.com/store/apps/details?id=app.uruppika).
 - 🌱 Currently working towards **RHCE** and **AWS Certified Solutions Architect – Associate**.
 - 📍 Kollam, Kerala, India · 📄 [My Resume](https://flowcv.com/resume/2agjief0itj4)
 
